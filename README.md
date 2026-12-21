@@ -73,7 +73,6 @@
 
 <!-- ACTIVITY:START -->
 - 2026-11-19 · 推送代码 · [heli-up/embedease-ai](https://github.com/heli-up/embedease-ai)
-- 2026-11-19 · 推送代码 · [heli-up/resume-selection](https://github.com/heli-up/resume-selection)
 <!-- ACTIVITY:END -->
 
 ## 联系
